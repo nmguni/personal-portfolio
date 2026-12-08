@@ -84,24 +84,12 @@ export const Hero = () => {
 
                      <button type="button" className="download-btn relative overflow-hidden rounded-full font-bold focus:outline-none focus-visible:ring-2 focus-visible:ring-primary  text-primary hover:bg-primary/20 shadow-lg shadow-primary/25 px-8 py-4 text-lg btn-animation" size="lg">
 
-                        <a href="../../public/docs/Ndumiso_Mguni_Resume.pdf"
-                           download="Ndumiso_Mguni_Resume.pdf">  Download CV
+                        <a href="../../public/docs/ndumiso_mguni_resume.pdf"
+                           download="ndumiso_mguni_nesume.pdf">  Download CV
 
                         </a>
                      </button>
 
-                     {/* <Button className="btn-animation"
-                        href="../assets/docs/Ndumiso_Mguni_Resume.pdf"
-                        download="Ndumiso_Mguni_Resume.pdf"
-                     >
-                        <a
-                           className="text-primary"
-                           href="../assets/docs/Ndumiso_Mguni_Resume.pdf"
-                           download="Ndumiso_Mguni_Resume.pdf"
-                        >
-                           Download CV
-                        </a>
-                     </Button> */}
                   </div>
 
                   {/* Social Links */}
