@@ -84,8 +84,8 @@ export const Hero = () => {
 
                      <button type="button" className="download-btn relative overflow-hidden rounded-full font-bold focus:outline-none focus-visible:ring-2 focus-visible:ring-primary  text-primary hover:bg-primary/20 shadow-lg shadow-primary/25 px-8 py-4 text-lg btn-animation" size="lg">
 
-                        <a href="../../public/docs/ndumiso_mguni_resume.pdf"
-                           download="ndumiso_mguni_nesume.pdf">  Download CV
+                        <a href="/ndumiso_mguni_resume.pdf"
+                           download="ndumiso_mguni_resume.pdf">  Download CV
 
                         </a>
                      </button>
